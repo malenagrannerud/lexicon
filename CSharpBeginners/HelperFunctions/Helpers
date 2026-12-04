@@ -1,0 +1,39 @@
+
+
+
+
+
+/*
+
+
+Q: Increase readability
+use more lines
+
+
+
+*/
+
+
+
+
+namespace HelperFunctions{ 
+    class Program{
+        static void Main(string[] args) {
+            Console.WriteLine("Hello      World!");
+            DisplayResult
+
+        }
+
+        private static void ReverseString(string message)
+        {
+            char[] messageArray = message.ToCharArray(); 
+            Array.Reverse(messageArray); 
+            return string.Concat(mrssageArray);
+        }
+
+        private static void DisplayResult()
+        {
+            
+        }
+    }
+}
