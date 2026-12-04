@@ -37,6 +37,9 @@ namespace HelloWorld{
             Console.WriteLine("END CHECK Split()");
             Console.WriteLine();
 
+            Console.WriteLine($"You entered [{inputString}] ", inputString);
+            Console.ReadLine(); 
+
             X = int.Parse(splittedString[0]); // Converts a string to an int
             Y = int.Parse(splittedString[1]);
             N = int.Parse(splittedString[2]);

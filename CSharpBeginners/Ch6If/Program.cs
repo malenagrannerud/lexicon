@@ -8,18 +8,17 @@ assignment
 Q: == operator
 An evalutation. True or false
 
-Q: if statement
-If true, run the code inside the {}. If false, check else if etc. 
-
-Q: Use {} after if
+Q: Use of {} after if
 If > 2 lines of code 
 
 Q: else if statements
-additional conditions. Runs until one is true.
-If true, it will not check the rest of the else if statements.
+Tests until ONE is true.
 
 Q: a last else
 "CATCH ALL", if non of the others are true 
+
+Q: Nested if statements
+Tests ALL statements. If true, run the code inside the {}. If false,check if etc. 
 
 Q: choose multiple if || else if
 if >1 condition can be true --> if
@@ -75,7 +74,7 @@ namespace Decisions {
             Console.Write("Choose a door: 1, 2, or 3: ");
             string userValue = Console.ReadLine();
 
-            // TERNARY OPERATOR, IF conditions are < 2 
+            // TERNARY OPERATOR, if and else only
             string message = (userValue == "1") ? "boat" : "strand of lint"; // if userValue == 1 --> "boat", else --> "strand of lint"
            
             //Console.Write("You won a "); 
