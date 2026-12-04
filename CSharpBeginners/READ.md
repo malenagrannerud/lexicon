@@ -3,33 +3,19 @@
 https://learn.microsoft.com/en-us/shows/CSharp-Fundamentals-for-Absolute-Beginners/
 
 
-
 file/new project/console window application/  --> Program.cs
+
+
 
 ## 1-INTRODUCTION 
 
 ## 2-INSTALLING VS STUDIO
 
-## 3-UNDERSTANDING YOU FIRST C# PROGRAM
-See Ch3/Program.cs
-
-Q: 2 parts in learning C#
-1-Learn syntax
-
-2-Learn pre built functionality
-
-Q: .NET framework 
-Class library fron microsoft. 
-
-Q: 2 part of .NET framework 
-1-Math, strings, dates, different displays, transformations accross network
-
-2-Runtime. 
+## Ch3-UNDERSTANDING YOU FIRST C# PROGRAM
 
 
+## Ch4-CREATING YOUR FIRST C# PROGRAM
 
-## 4-CREATING YOUR FIRST C# PROGRAM
-See Ch4/Program.cs
 
 ## 5-DATA TYPES AND VARIABLES
 
@@ -37,9 +23,9 @@ See Ch4/Program.cs
 
 ## 7-THE FOR ITERATION STATEMENT
 
-## 8-UNDERSTANDING ARRAYS
+## Ch 8-UNDERSTANDING ARRAYS
 
-## 9-DEFINING & CALLING METHODS
+## Ch 9-DEFINING & CALLING METHODS
 
 ## 10-WHILE ITERATION STATEMENT
 
