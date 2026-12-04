@@ -23,16 +23,25 @@ Q: else
 All other cases
 
 Q: scope
-Inside {} is in scope. Outside is out of scope.
+{inside scope} out of scope.
+
+EX: scope 
+    { int x=5; 
+        { int y=3;
+        Console.WriteLine(x+y); // 8
+        }
+    Console.WriteLine(x+y); // error, y is out of scope
+    }
 
 Q: concatenation
-Adding sting using +
+Adding strings using +
 
+Q: ternary operator ?
+if/else in one row. 
 
-if, else if, else
+Q: string interpolation
+Console.WriteLine($"You entered {userValue}, therefore you won a {message}");
 
-  
-  
 */
 
 namespace Decisions {
@@ -42,8 +51,6 @@ namespace Decisions {
             Console.WriteLine("BOBS BIG GIVEAWAY!");
             Console.Write("Choose a door: 1, 2, or 3: ");
             string userValue = Console.ReadLine();
-
-            
 
             string message; // scope: inside all {} and inside them.. 
 
@@ -65,19 +72,17 @@ namespace Decisions {
             Console.Write("Choose a door: 1, 2, or 3: ");
             string userValue = Console.ReadLine();
 
-            string message = (userValue == "1") ? "boat" : "strand of lint";
+            // TERNARY OPERATOR, IF conditions are < 2 
+            string message = (userValue == "1") ? "boat" : "strand of lint"; // if userValue == 1 --> "boat", else --> "strand of lint"
            
             //Console.Write("You won a "); 
             //Console.Write(message); 
             //Console.Write("."); 
             //Console.WriteLine("You won a {0}", message);
 
-            Console.WriteLine("You entered {0}, therefore you won a {1}", userValue, message);
+            // STRING INTERPOLATION
+            Console.WriteLine($"You entered {userValue}, therefore you won a {message}", userValue, message);
             Console.ReadLine(); 
-
-
-
-
         }
     }   
 }
