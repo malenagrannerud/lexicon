@@ -2,11 +2,16 @@
 # Videokurs: C# for absolute beginners
 https://learn.microsoft.com/en-us/shows/CSharp-Fundamentals-for-Absolute-Beginners/
 
+
+
+file/new project/console window application/  --> Program.cs
+
 ## 1-INTRODUCTION 
 
 ## 2-INSTALLING VS STUDIO
 
 ## 3-UNDERSTANDING YOU FIRST C# PROGRAM
+See Ch3/Program.cs
 
 Q: 2 parts in learning C#
 1-Learn syntax
@@ -21,7 +26,10 @@ Q: 2 part of .NET framework
 
 2-Runtime. 
 
+
+
 ## 4-CREATING YOUR FIRST C# PROGRAM
+See Ch4/Program.cs
 
 ## 5-THE IF DECISION STATEMENT
 
