@@ -7,23 +7,30 @@ namespace Decisions {
             Console.Write("Choose a door: 1, 2, or 3: ");
             string userValue = Console.ReadLine();
 
+            string message; 
+
             if (userValue == "1"){
-                string message = "You won a new car!";
-                Console.WriteLine(message);   
+                message = "You won a new car!"; // IF ONLY ONE LINE, REMOVE CURLY BRACES
             }
             else if (userValue == "2"){
-                string message = "You won a new boat!"; 
-                Console.WriteLine(message);  
+                message = "You won a new boat!"; 
+                 
 
             }
             else if (userValue == "3"){
-                string message = "You won a new boat!";
-                Console.WriteLine("You won a new cat!");   
+                message = "You won a new cat!";
+                 
             }
             else { // "CATCH ALL", if non of the others are true 
-                string message= "Sorry, we didn't understand. You lose!";
-                Console.WriteLine(message);   
-            }     
+                message = "Sorry, we didn't understand.";
+                message = "You loose!"; 
+                message += "You loose"; 
+            }    
+
+
+
+            Console.WriteLine(message);  // message must be in scope 
+            Console.ReadLine();    
 
 
 
