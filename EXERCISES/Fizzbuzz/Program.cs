@@ -1,11 +1,5 @@
 ﻿
 
-
-
-
-
-
-
 using System; // System: slipper skriva System.Console....
 using System.Collections.Generic;
 using System.Linq;
@@ -13,31 +7,39 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace HelloWorld{ 
-    class Program
-    {
+    class Program {
         static void Main(string[] args) {
             
-            // 1. Create container for X, Y, N
-            int X=0, Y=0, N=0 ;
+            // 1. Create containers for X, Y, N
+            int X=0, Y=0, N=0;
 
             // 2. Assign X, Y, N 
             Console.WriteLine("Enter [X Y N], 1<=X && X<Y && Y<=N && N<=100 ");
-            string input = Console.ReadLine(); 
+            string inputString = Console.ReadLine(); 
             
-            /* Double check how input is formatted */
-            for(int i=0; i<input.Length; i++){ // string --> a char of chars. Ex. '20'|' '|'30'|' '|'100'
-                Console.Write(input[i]);
+            Console.WriteLine();
+            Console.WriteLine("CHECK inputString FORMATTING");
+            for(int i=0; i<inputString.Length; i++){ // inputString --> array of 'c','h','a','r','s' (OBS, inget null i slutet)
+                Console.Write("'" + inputString[i] + "',"); // Ex. inputString = [2 30 40]-->  '2',' ','3','0',' ','4','0'
             }
             Console.WriteLine();
+            Console.WriteLine("END CHECK inputString FORMATTING");
+            Console.WriteLine();
             
+            string [] splittedString = inputString.Split(' '); // Split(), splits a string by separators --> substrings
             
-            string [] splits = input.Split(' '); // Split(), splits a string containing separators into substrings
+            Console.WriteLine();
+            Console.WriteLine("CHECK Split()");
+            for(int i=0; i<splittedString.Length; i++){ 
+                Console.Write("[" + splittedString[i] + "]");
+            }
+            Console.WriteLine();
+            Console.WriteLine("END CHECK Split()");
+            Console.WriteLine();
 
-            
-
-            X = int.Parse(splits[0]);
-            Y = int.Parse(splits[1]);
-            N = int.Parse(splits[2]);
+            X = int.Parse(splittedString[0]); // Converts a string to an int
+            Y = int.Parse(splittedString[1]);
+            N = int.Parse(splittedString[2]);
 
             /*
             if(1<=X && X<Y && Y<=N && N<=100) {
@@ -48,19 +50,18 @@ namespace HelloWorld{
             }
             */
 
-            // 3. Loopa från 1-N
-                // Om talet är delbart med X, byt talet till Fizz
-                // Om talet är delbart med Y, byt talet till Buzz
-                // Om talet är delbart med X och Y, byt talet till FizzBuzz
-                // 4. Skriv ut talen 1-N med new line efter varje
-            
+            // 3. Print numbers from 1 to N 
+                // If the number is divisible by X, replace it with Fizz
+                // If the number is divisible by Y, replace it with Buzz
+                // If the number is divisible by both X and Y, replace it with FizzBuzz
+                // 4. Print the numbers 1-N with a new line after each
             for(int i = 1; i <= N; i++) {
                 if (i%X==0 && i%Y== 0) Console.WriteLine("FizzBuzz");
                 else if (i % X == 0) Console.WriteLine("Fizz");
                 else if (i % Y == 0) Console.WriteLine("Buzz");
                 else Console.WriteLine(i); 
             }
-            // 5. Testa med exemeplena
+            // 5. Try with Kattis example inputs
         }
     }
 }
