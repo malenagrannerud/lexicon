@@ -5,10 +5,12 @@
 ## EGET ARBETE UNDER TOK
 
 Q: Behöver installera i setup
+
 Add "Open with Code" action to Windows explorer file context menu
 Add "Open with Code" action to Windows directory context menu
 
 Q: Addera under extensions
+
 C# dev kit och C# Base lang support
 
 ### Länkar: 
