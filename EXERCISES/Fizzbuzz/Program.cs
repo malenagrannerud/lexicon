@@ -16,23 +16,39 @@ namespace HelloWorld{
     class Program
     {
         static void Main(string[] args) {
+            Console.WriteLine("WELCOME TO FIZZBUZZ");
+
+
+
 
             // 1. Skapa plats för 3 tal
-            int [] inputArray = new int[3];  // inputArray[0] = X, inputArray[1] = Y, inputArray[2] = N     
-            
+            int X, Y, N;
 
             // 2. Läs in varje tal
-            Console.WriteLine("Välj X, Y och N, mellanslag mellan varje tal ");
-            int X = Convert.ToInt32(Console.ReadLine());
-            int Y = Convert.ToInt32(Console.ReadLine());
-            int N = Convert.ToInt32(Console.ReadLine());
 
+            Console.WriteLine("Pick [X Y N] (1 ≤ X < Y ≤ N ≤ 100)");
+            string input = Console.ReadLine(); // String inpput is a char array. Ex. '20'|' '|'30'|' '|'40'
+            string [] splits = input.Split(' '); // delar upp input där '' finns
+
+            X  = int.Parse(splits[0]);
+            Y = int.Parse(splits[1]);
+            N = int.Parse(splits[2]);
+
+
+            Console.WriteLine("You picked: X = " + X + ", Y = " + Y + ", N = " + N);
+
+                
+
+        
+            
             
 
-            for (int i = 0; i < 4; i++){
-                Console.WriteLine(inputArray[i]);
-            }
 
+
+
+            
+    
+        
 
           //3. Loopa från 1-N
     // Om talet är delbart med X, byt talet till Fizz
