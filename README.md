@@ -15,4 +15,8 @@ C# dev kit och C# Base lang support
 - https://code.visualstudio.com/docs/csharp/get-started
 - https://code.visualstudio.com/Docs/languages/csharp
 
-### 
+### C# for beginners
+
+
+### FIZZBUZZ
+
