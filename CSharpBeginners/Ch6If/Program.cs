@@ -1,6 +1,5 @@
 ﻿
 
-
 /* Ch6 THE IF DECISION STATEMENT
 
 Q: = operator
@@ -10,17 +9,21 @@ Q: == operator
 An evalutation. True or false
 
 Q: if statement
-If true, run the code inside the {}. If false, skip it.
+If true, run the code inside the {}. If false, check else if etc. 
 
 Q: Use {} after if
 If > 2 lines of code 
 
-Q: else if
-additional conditions. Runs if previous is false.
+Q: else if statements
+additional conditions. Runs until one is true.
 If true, it will not check the rest of the else if statements.
 
-Q: else
-All other cases
+Q: a last else
+"CATCH ALL", if non of the others are true 
+
+Q: choose multiple if || else if
+if >1 condition can be true --> if
+if only 1 condition can be true --> choose if
 
 Q: scope
 {inside scope} out of scope.
