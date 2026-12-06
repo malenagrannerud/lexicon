@@ -1,70 +1,84 @@
 ﻿
 
-using System; // System: slipper skriva System.Console....
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace HelloWorld{ 
+namespace FizzBuzz{ 
     class Program {
         static void Main(string[] args) {
-            
-            // 1. Create containers for X, Y, N
-            int X=0, Y=0, N=0;
 
-            // 2. Assign X, Y, N 
-            Console.WriteLine("Enter [X Y N], 1<=X && X<Y && Y<=N && N<=100 ");
+            Console.WriteLine("\nWELCOME TO FIZZBUZZ\n");
+            
+            // 1. READ USERS INPUT X Y N AS A STRING
+            Console.Write("Enter [X Y N] as (1 ≤ X) & (X < Y) & (Y ≤ N) & (N ≤ 100): ");
             string inputString = Console.ReadLine(); 
-            
             Console.WriteLine();
-            Console.WriteLine("CHECK inputString FORMATTING");
-            for(int i=0; i<inputString.Length; i++){ // inputString --> array of 'c','h','a','r','s' (OBS, inget null i slutet)
-                Console.Write("'" + inputString[i] + "',"); // Ex. inputString = [2 30 40]-->  '2',' ','3','0',' ','4','0'
+
+            TestInteriorOfAString(inputString);
+
+            // 2. SPLIT THE STRING IN THREE SUBSTRINGS
+            string[] arrayOfSubstrings = inputString.Split(' '); // splits a string by ' '  --> substrings
+            if (arrayOfSubstrings.Length != 3){
+                Console.WriteLine("Enter exactly three numbers: X Y N");
+            return;
             }
-            Console.WriteLine();
-            Console.WriteLine("END CHECK inputString FORMATTING");
-            Console.WriteLine();
+
+            TestSplit("22 33 44");
+            TestSplit("22 100 100");
+            TestSplit(inputString); 
+           
             
-            string [] splittedString = inputString.Split(' '); // Split(), splits a string by separators --> substrings
-            
-            Console.WriteLine();
-            Console.WriteLine("CHECK Split()");
-            for(int i=0; i<splittedString.Length; i++){ 
-                Console.Write("[" + splittedString[i] + "]");
-            }
-            Console.WriteLine();
-            Console.WriteLine("END CHECK Split()");
-            Console.WriteLine();
+            // 3. CONVERT EACH SUBSTRING TO AN INT (skips for loop)
+            int x = int.Parse(arrayOfSubstrings[0]); 
+            int y = int.Parse(arrayOfSubstrings[1]);
+            int n = int.Parse(arrayOfSubstrings[2]);
 
-            Console.WriteLine($"You entered [{inputString}] ", inputString);
-            Console.ReadLine(); 
-
-            X = int.Parse(splittedString[0]); // Converts a string to an int
-            Y = int.Parse(splittedString[1]);
-            N = int.Parse(splittedString[2]);
-
-            /*
-            if(1<=X && X<Y && Y<=N && N<=100) {
-                Console.WriteLine(" Input is valid ");
-            } else {
-                Console.WriteLine(", Input is invalid - please try again. ");
+            // 4. CHECK IF INPUT NRS FOLLOWS PATTERN (1 ≤ X) & ... 
+            bool okPattern = IsIntPatternValid(x, y, n); 
+            if (!okPattern){
+                Console.WriteLine("Not correct pattern of ints [X Y N]"); 
                 return; 
             }
-            */
 
-            // 3. Print numbers from 1 to N 
-                // If the number is divisible by X, replace it with Fizz
-                // If the number is divisible by Y, replace it with Buzz
-                // If the number is divisible by both X and Y, replace it with FizzBuzz
-                // 4. Print the numbers 1-N with a new line after each
-            for(int i = 1; i <= N; i++) {
-                if (i%X==0 && i%Y== 0) Console.WriteLine("FizzBuzz");
-                else if (i % X == 0) Console.WriteLine("Fizz");
-                else if (i % Y == 0) Console.WriteLine("Buzz");
+            // 5. PRINT FIZZ BUZZ 
+            Console.WriteLine("-----------------------"); 
+            FizzBuzz(x,y,n); 
+            
+        }
+
+
+
+        // ************** HELPER METHODS ******************
+        static bool IsIntPatternValid(int x, int y, int n){
+            return 1 <= x && x < y && y <= n && n <= 100; 
+        }
+
+
+        static void FizzBuzz(int x, int y, int n){
+            for(int i = 1; i <= n; i++) {
+                if ( (i % x == 0) && (i % y == 0)) Console.WriteLine("FizzBuzz"); // Check FizzBuzz first, else caught by Fizz
+                else if (i % x == 0) Console.WriteLine("Fizz");
+                else if (i % y == 0) Console.WriteLine("Buzz");
                 else Console.WriteLine(i); 
             }
-            // 5. Try with Kattis example inputs
+
+        }
+        
+        // ************** LEARNING TEST METHODS ******************
+        static void TestInteriorOfAString(string input){
+            Console.WriteLine("TTTTTTTTTTTTTTTTTTT"); 
+            Console.WriteLine("\nTest how a string variable looks like: ");
+            for( int i = 0; i < input.Length; i++ ){ // (OBS, inget null i slutet)
+                Console.WriteLine($"i = {i} '{input[i]}'  ");
+            }
+        }
+
+        static void TestSplit(string input){
+            Console.WriteLine("TTTTTTTTTTTTTTTTTTT"); 
+            Console.WriteLine("\nVerify so Split() work as intended");
+            string[] arrayOfParts = input.Split(' '); 
+
+            for(int i=  0; i < arrayOfParts.Length; i++){ 
+                Console.WriteLine($"Substring nr {i + 1}: [{arrayOfParts[i]}]");
+            }
+            Console.WriteLine("-----------------------"); 
         }
     }
 }
