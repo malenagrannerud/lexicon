@@ -1,26 +1,21 @@
 ﻿
 
 /* 5-DATA TYPES AND VARIABLES
+ - declare a variable
+ - choose data type for a variable
+ - initialize a variable
 
 
+Q: variable
+bucket in memory for holding a value. 
 
-// - declare a variable
-// - choose data type for a variable
-// - initialize a variable
+Q: declaire a var
+telling compiler size of the bucket
 
+Q: memory space for a varible bucket
+.Net runtime space. 
 
 */
-
-
-// Q: variable
-// bucket in memory for holding a value. 
-
-// Q: declaire a var
-// telling compiler size of the bucket
-
-// Q: memory space for a varible bucket
-// .Net runtime space. 
-
 
 using System; 
 using System.Collections.Generic;
@@ -50,14 +45,6 @@ namespace HelloWorld {
             Console.ReadLine(); 
 
 
-
-
-
-
-
-
-
         }
-        
     }
 }

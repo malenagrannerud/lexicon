@@ -5,9 +5,6 @@ Q: Array
 Collection of data.
 Bucket in the memory that holds values
 
-Q: Why array
-
-
 
 */
 
