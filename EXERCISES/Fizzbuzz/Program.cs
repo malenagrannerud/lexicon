@@ -11,21 +11,20 @@ namespace FizzBuzz{
             string inputString = Console.ReadLine(); 
             Console.WriteLine();
 
-            TestInteriorOfAString(inputString);
+            // TestInteriorOfAString(inputString);
 
-            // 2. SPLIT THE STRING IN THREE SUBSTRINGS
+            // 2. SPLIT THE STRING IN 3 SUBSTRINGS
             string[] arrayOfSubstrings = inputString.Split(' '); // splits a string by ' '  --> substrings
             if (arrayOfSubstrings.Length != 3){
                 Console.WriteLine("Enter exactly three numbers: X Y N");
             return;
             }
-
-            TestSplit("22 33 44");
-            TestSplit("22 100 100");
-            TestSplit(inputString); 
+            // TestSplit("22 33 44");
+            // TestSplit("22 100 100");
+            // TestSplit(inputString); 
            
             
-            // 3. CONVERT EACH SUBSTRING TO AN INT (skips for loop)
+            // 3. CONVERT EACH SUBSTRING TO AN INT 
             int x = int.Parse(arrayOfSubstrings[0]); 
             int y = int.Parse(arrayOfSubstrings[1]);
             int n = int.Parse(arrayOfSubstrings[2]);
@@ -39,8 +38,7 @@ namespace FizzBuzz{
 
             // 5. PRINT FIZZ BUZZ 
             Console.WriteLine("-----------------------"); 
-            FizzBuzz(x,y,n); 
-            
+            PrintFizzBuzz(x, y, n);   
         }
 
 
@@ -51,14 +49,19 @@ namespace FizzBuzz{
         }
 
 
-        static void FizzBuzz(int x, int y, int n){
-            for(int i = 1; i <= n; i++) {
-                if ( (i % x == 0) && (i % y == 0)) Console.WriteLine("FizzBuzz"); // Check FizzBuzz first, else caught by Fizz
-                else if (i % x == 0) Console.WriteLine("Fizz");
-                else if (i % y == 0) Console.WriteLine("Buzz");
-                else Console.WriteLine(i); 
-            }
+        // LOGIC: returns the word for one number. 
+        static string FizzBuzzWord(int i, int x, int y){
+            if (i % x == 0 && i % y == 0) return "FizzBuzz";   // check FizzBuzz first, else caught by Fizz
+            if (i % x == 0) return "Fizz";
+            if (i % y == 0) return "Buzz";
+            return i.ToString();
+        }
 
+        // loops from 1 to n and prints each word
+        static void PrintFizzBuzz(int x, int y, int n){
+            for (int i = 1; i <= n; i++){
+            Console.WriteLine(FizzBuzzWord(i, x, y));
+            }
         }
         
         // ************** LEARNING TEST METHODS ******************
