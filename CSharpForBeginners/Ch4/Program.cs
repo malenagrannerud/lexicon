@@ -1,5 +1,14 @@
-﻿
-// CH 4-CREATING YOU FIRST C# PROGRAM
+﻿/* CH 4-CREATING YOU FIRST C# PROGRAM
+
+Q: C# case sensitive
+Small and capital letter not the same
+
+
+
+
+
+*/
+
 
 using System; 
 using System.Collections.Generic;
@@ -19,7 +28,7 @@ namespace HelloWorld
     
 
         }
-        // Console.ReadLine();  writing code here --> build error. 
+        // Console.ReadLine();  Out of scope (Main) --> build error. 
         
     }
 }
