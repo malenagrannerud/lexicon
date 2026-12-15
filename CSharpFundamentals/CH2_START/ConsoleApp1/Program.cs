@@ -1,49 +1,43 @@
-﻿/* 1-GETTING STARTED WITH C# AND .NET
+﻿/* CSharpFundamentals/CH2_START/ConsoleApp1
 
-Q: Different app types 
-1-console (read and write text)
-
-Q: project 
-containers for code --> compiled
-
-Q: .NET templates
-different 
-
-Q: build 
-only compiles code and show errors. build only to show errors 
-If error: click on it
-
-Q: run 
-compiles and runs
----------------------- CREATING UR FIRST APP
-
-Step 1: create new project
-Step 2: choose template: console app (text based terminal app)
-Step 3: name the project, pick save location & target framework (.NET 8 or whatever)
-Step 4: build and run
-
-Q: Console class
-read and write text
---------------------- WRITING C# code
-Q: IntelliSense
-suggestsions 
-
-Q: IntelliCode
-AI help 
-
--------------------- FILES
-
-Q: Program.cs
-file where code is written
-
-Q: Project
-
+1-GETTING STARTED WITH C# AND .NET
 
 */
 
+/*
 Console.WriteLine("Hello, World!"); // write line ends with new line
 Console.WriteLine("Please enter your name"); 
 Console.Write("here: "); 
 string name = Console.ReadLine(); // name is a place in memomry to store strings
 Console.WriteLine("Hello " + name); // + concats strings
+*/
 
+/* DEBUG 
+
+1. add break point, red dot to the left to calculations
+2. run debugger
+3. inspect variables (top left)
+4. correct and rerun
+5. remove dot
+
+
+
+
+
+
+Console.WriteLine("CALCULATES SUM...");
+
+int nr1 = 10;
+int nr2 = 5;
+int sum = nr1 - nr2;  // bugg, we want + not -
+
+Console.WriteLine("Result: " + sum);
+*/
+
+Console.WriteLine("Please enter your first name:");
+string firstName = Console.ReadLine(); // add breakpoint. see what user entered
+
+Console.WriteLine("Please enter your last name:"); // add breakpoint. see what user entered
+string lastName = Console.ReadLine();
+
+Console.WriteLine("Hello " + firstName + " " + lastName); // add breakpoint. see whats written before its displayed
