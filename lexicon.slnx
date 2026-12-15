@@ -1,2 +1,5 @@
 <Solution>
+  <Folder Name="/LEXICON/">
+    <Project Path="LEXICON/GitAndDebugDemo/GitAndDebugDemo.csproj" />
+  </Folder>
 </Solution>
